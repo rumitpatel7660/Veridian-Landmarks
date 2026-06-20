@@ -1,0 +1,44 @@
+<!-- Veridian Landmarks — Reusable Navigation Component -->
+<nav class="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container-luxury">
+    <div class="flex items-center justify-between">
+      <!-- Logo -->
+      <a href="index.html" class="navbar-logo" aria-label="Veridian Landmarks Home">
+        <span data-config="logo-text">Veridian</span> <span data-config="logo-subtext">Landmarks</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <div class="hide-mobile flex items-center gap-8" data-nav-links>
+        <!-- Links populated by JS from config -->
+      </div>
+
+      <!-- Desktop CTA Buttons -->
+      <div class="hide-mobile flex items-center gap-3">
+        <a href="#" data-config="phone" class="btn btn-outline btn-sm" data-show-text aria-label="Call us">
+          Call Now
+        </a>
+        <a href="#" data-config="whatsapp" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" aria-label="WhatsApp">
+          WhatsApp
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger -->
+      <button class="hamburger hide-desktop" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu Overlay -->
+<div class="mobile-menu" role="dialog" aria-label="Mobile navigation">
+  <div class="flex flex-col items-center gap-6" data-nav-links>
+    <!-- Links populated by JS -->
+  </div>
+  <div class="flex flex-col items-center gap-4 mt-8">
+    <a href="#" data-config="phone" class="btn btn-outline" data-show-text>Call Now</a>
+    <a href="#" data-config="whatsapp" target="_blank" rel="noopener noreferrer" class="btn btn-primary">WhatsApp</a>
+  </div>
+</div>

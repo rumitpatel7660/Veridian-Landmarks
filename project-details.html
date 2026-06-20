@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore detailed information about Veridian Landmarks luxury properties — amenities, specifications, pricing, and gallery.">
+  <meta name="keywords" content="Luxury Real Estate, Premium Properties, Luxury Villas, Property Details">
+  <meta property="og:title" content="Project Details | Veridian Landmarks">
+  <meta property="og:type" content="website">
+  <title>Project Details | Veridian Landmarks</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { black: '#0D0D0D', charcoal: '#171717', gold: '#C7A15A', 'gold-light': '#D9B36C' } } } }
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+</head>
+<body data-page="project-details" class="page-transition">
+
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div id="navbar-container"></div>
+
+  <main data-project-detail>
+    <!-- Project Hero -->
+    <section class="hero" style="min-height: 70vh;">
+      <div class="hero-bg">
+        <img data-project-hero src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920&q=85" alt="Project hero" loading="eager">
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content container-luxury w-full pt-32 pb-16">
+        <nav class="breadcrumb mb-4 animate-on-scroll fade-up">
+          <a href="index.html">Home</a> / <a href="projects.html">Projects</a> / <span data-project-name>Project</span>
+        </nav>
+        <p class="label-gold mb-3 animate-on-scroll fade-up delay-100" data-project-type>Luxury Residences</p>
+        <h1 class="heading-xl mb-4 animate-on-scroll fade-up delay-200" data-project-name>Project Name</h1>
+        <p class="body-lg animate-on-scroll fade-up delay-300">
+          <span data-project-location>Location</span> · <span data-project-status>Status</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- Project Specs -->
+    <section class="section section-charcoal" aria-label="Project specifications">
+      <div class="container-luxury">
+        <div class="project-specs animate-on-scroll fade-up">
+          <div class="spec-item">
+            <div class="spec-value" data-project-price>₹12.5 Cr</div>
+            <div class="spec-label">Starting Price</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-value" data-project-area>3,200 sq.ft.</div>
+            <div class="spec-label">Area Range</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-value" data-project-beds>3-5 BHK</div>
+            <div class="spec-label">Configuration</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-value" data-project-possession>Q4 2027</div>
+            <div class="spec-label">Possession</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Description -->
+    <section class="section section-dark" aria-labelledby="project-about">
+      <div class="container-luxury">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+          <div class="lg:col-span-2 animate-on-scroll fade-left">
+            <div class="section-divider !mx-0"></div>
+            <p class="label-gold mb-4">Overview</p>
+            <h2 id="project-about" class="heading-lg mb-6">About This Project</h2>
+            <p class="body-lg mb-8" data-project-description>
+              Project description will be loaded here.
+            </p>
+
+            <h3 class="heading-sm mb-4 text-gold">Key Highlights</h3>
+            <ul data-project-highlights>
+              <!-- Highlights populated by JS -->
+            </ul>
+          </div>
+
+          <div class="animate-on-scroll fade-right">
+            <div class="glass-card-dark p-8 sticky top-28">
+              <h3 class="heading-sm mb-6">Project Details</h3>
+              <div class="space-y-4 mb-8">
+                <div class="flex justify-between border-b border-white/10 pb-3">
+                  <span class="text-white/50 text-sm">Type</span>
+                  <span class="text-sm" data-project-type>—</span>
+                </div>
+                <div class="flex justify-between border-b border-white/10 pb-3">
+                  <span class="text-white/50 text-sm">Floors</span>
+                  <span class="text-sm" data-project-floors>—</span>
+                </div>
+                <div class="flex justify-between border-b border-white/10 pb-3">
+                  <span class="text-white/50 text-sm">Units</span>
+                  <span class="text-sm" data-project-units>—</span>
+                </div>
+                <div class="flex justify-between border-b border-white/10 pb-3">
+                  <span class="text-white/50 text-sm">Status</span>
+                  <span class="text-sm text-gold" data-project-status>—</span>
+                </div>
+              </div>
+              <button data-open-inquiry class="btn btn-primary w-full mb-3">Schedule Visit</button>
+              <a href="#" data-config="whatsapp" target="_blank" rel="noopener noreferrer" class="btn btn-outline w-full">WhatsApp Inquiry</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Amenities -->
+    <section class="section section-charcoal" aria-labelledby="amenities-heading">
+      <div class="container-luxury">
+        <div class="text-center mb-12">
+          <div class="section-divider animate-on-scroll fade-up"></div>
+          <p class="label-gold mb-4 animate-on-scroll fade-up delay-100">Amenities</p>
+          <h2 id="amenities-heading" class="heading-lg animate-on-scroll fade-up delay-200">World-Class Amenities</h2>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 animate-on-scroll fade-up" data-project-amenities>
+          <!-- Amenities populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Gallery -->
+    <section class="section section-dark" aria-labelledby="project-gallery-heading">
+      <div class="container-luxury">
+        <div class="text-center mb-12">
+          <div class="section-divider animate-on-scroll fade-up"></div>
+          <p class="label-gold mb-4 animate-on-scroll fade-up delay-100">Gallery</p>
+          <h2 id="project-gallery-heading" class="heading-lg animate-on-scroll fade-up delay-200">Project Gallery</h2>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4" data-project-gallery>
+          <!-- Gallery populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" aria-labelledby="detail-cta">
+      <div class="container-luxury text-center relative z-10">
+        <h2 id="detail-cta" class="heading-lg mb-6 animate-on-scroll fade-up">Interested in <span data-project-name>This Project</span>?</h2>
+        <p class="body-lg max-w-xl mx-auto mb-10 animate-on-scroll fade-up delay-100">
+          Connect with our sales team for pricing, floor plans, and exclusive previews.
+        </p>
+        <div class="flex flex-wrap justify-center gap-4 animate-on-scroll fade-up delay-200">
+          <a href="tel:+919876543210" data-config="phone" class="btn btn-primary">Call Now</a>
+          <button data-open-inquiry class="btn btn-outline-gold">Book Site Visit</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-container"></div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

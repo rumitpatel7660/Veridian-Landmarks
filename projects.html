@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Veridian Landmarks' portfolio of luxury residential and commercial projects across Mumbai, Alibaug, Gurugram, and beyond.">
+  <meta name="keywords" content="Luxury Villas, Premium Properties, Residential Projects, Commercial Projects, Luxury Real Estate">
+  <meta property="og:title" content="Projects | Veridian Landmarks">
+  <meta property="og:description" content="Explore our curated collection of architectural masterpieces.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80">
+  <title>Projects | Veridian Landmarks — Luxury Properties</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { black: '#0D0D0D', charcoal: '#171717', gold: '#C7A15A', 'gold-light': '#D9B36C' } } } }
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+</head>
+<body data-page="projects" class="page-transition">
+
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div id="navbar-container"></div>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="page-hero-bg">
+        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920&q=85" alt="Luxury property portfolio" loading="eager">
+      </div>
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content container-luxury w-full pt-32">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> / Projects
+        </nav>
+        <h1 class="heading-xl">Our Projects</h1>
+        <p class="body-lg max-w-xl mt-4">Architectural masterpieces across India's most prestigious addresses.</p>
+      </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section id="properties" class="section section-dark" aria-labelledby="all-projects-heading">
+      <div class="container-luxury">
+        <div class="text-center mb-16">
+          <div class="section-divider animate-on-scroll fade-up"></div>
+          <p class="label-gold mb-4 animate-on-scroll fade-up delay-100">Portfolio</p>
+          <h2 id="all-projects-heading" class="heading-lg animate-on-scroll fade-up delay-200">Premium Properties</h2>
+          <p class="body-lg max-w-2xl mx-auto mt-4 animate-on-scroll fade-up delay-300">
+            From sea-facing penthouses to private coastal villas — each project is a unique expression of luxury.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8" data-all-projects>
+          <!-- Projects populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section section-charcoal" aria-labelledby="why-projects">
+      <div class="container-luxury">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div class="animate-on-scroll fade-left">
+            <div class="section-divider !mx-0"></div>
+            <p class="label-gold mb-4">Why Veridian</p>
+            <h2 id="why-projects" class="heading-lg mb-6">Every Project, A Landmark</h2>
+            <p class="body-lg mb-6">
+              Our projects are more than residences — they are investments in lifestyle, legacy, and long-term value. Each development undergoes rigorous design review, premium material selection, and quality assurance.
+            </p>
+            <ul class="space-y-3">
+              <li class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                <span class="text-white/70">Prime locations with high appreciation potential</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                <span class="text-white/70">Internationally acclaimed architectural design</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                <span class="text-white/70">Transparent pricing and timely delivery</span>
+              </li>
+            </ul>
+          </div>
+          <div class="story-image animate-on-scroll fade-right">
+            <img src="https://images.unsplash.com/photo-1486718448742-163732cd1544?w=900&q=80" alt="Architectural design" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" aria-labelledby="projects-cta">
+      <div class="container-luxury text-center relative z-10">
+        <h2 id="projects-cta" class="heading-lg mb-6 animate-on-scroll fade-up">Interested in a Private Viewing?</h2>
+        <p class="body-lg max-w-xl mx-auto mb-10 animate-on-scroll fade-up delay-100">
+          Schedule an exclusive site visit with our property consultants.
+        </p>
+        <div class="flex flex-wrap justify-center gap-4 animate-on-scroll fade-up delay-200">
+          <button data-open-inquiry class="btn btn-primary">Book Site Visit</button>
+          <a href="contact.html" class="btn btn-outline">Contact Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-container"></div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
